@@ -37,4 +37,5 @@ kubectl get pods -n minio
 
 ``` bash
 kubectl port-forward svc/minio -n minio 9000:9000
+kubectl port-forward svc/minio-console -n minio 9001:9001
 ```
